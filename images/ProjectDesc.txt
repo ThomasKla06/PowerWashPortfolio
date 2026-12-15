@@ -1,10 +1,52 @@
 CS 458-002 Software Engineering Practicum
 Modular Storefront
-Tools used: Node.js React.js Express PostgresSQL PGAdmin VSCode Github
+Node.js React.js Express PostgresSQL PGAdmin Jira SCRUM VSCode Github
 Worked in a group of 4 to develop a web application that allows users to easily create websites using premade code snippets as building blocks
 Site features project creation and saving, secure user accounts, easily navigable UI
 Group members worked together through agile development with daily SCRUM and using Jira for sprint planning and task management
+Regular sprint reviews to check on the overall progress, plan for what comes next, and analyze our systems
 I worked on the site navigation, user account creation and authorization, overall design and the website creation tools
-The project gave me experience as close to that of working in industry as possible in a class setting with regular sprint reviews and deadlines needing to be met
+The project gave me experience as close to that of working in industry as possible in a class setting
 End project
-CS 348-002 Software Engineering 
+CS 348-002 Software Engineering Principles
+SI Scheduler
+HTML SQL PHP C Trello VSCode Github
+Worked in a group of 6 to develop a web application that allows a scheduler to assign SIs to classes based on their schedules
+Allowed Professors to log in and input their class schedule, as well as SIs to log in and input their availability
+Front end pages would pull SIs from the database based on their availability to make scheduling easy
+I worked on the front end HTML and PHP
+The project gave me an introduction to agile development and working with a team. We used Trello to plan sprints and had daily SCRUM meetings
+End project
+MSCS 446 Numerical Analysis
+Image Compressor
+Python Jupyter VSCode
+Worked in a group of 4 to develop a program that takes an image input and returns a compressed version or the reverse
+Learned about the Discrete Cosine Transform and its Inverse
+I mainly worked on the mathematics of it, learning the definitions of the DCT-II and IDCT and how to apply it
+End project
+MSCS 271-001 Formal Languages and Finite Automata
+Conway's Game of Life Deep Dive
+Python Golly VSCode
+Worked with one partner to develop a program that takes text input and creates a scrolling banner made in Conway's Game of Life
+Learned about Conway's Game of Life structures, how to make spaceships, guns, and still life
+We worked together through pair programming and independent tasks
+I worked on creating a grammar for the program that told it where to place spaceships and we worked together on the main script
+End project
+CS 244-004 Data Structures
+The Knight Problem
+C++ VisualStudio
+Worked independently on a programming challenge intended to be a skill check for programming knowledge
+The challenge was to simulate how many moves it would take for a Knight to have no legal moves left on an infinite chess board where it can only visit each square once
+Each space had a value, with the knight starting at the center square with value one, and the value incrementing in a spiral pattern
+I had to figure out how to generate an essentially infinite chess board of spiraling numbers, and program the knight's behavior
+The program had to keep track of where the knight was, which squares it had been to, and be able to decide what square it goes to next
+End project
+CS 244-004 Data Structures
+Huffman Pair Encoder
+C++ VisualStudio
+Worked independently on a programming challenge meant to teach about encoding and binary search trees
+The challenge was to code a Huffman Encoding program and a second version that encodes pairs of characters rather than individuals, then compare the two
+I had to code a binary search tree and then code both versions of Huffman encoding
+The project took .txt files as input and output new files with the encoded text and a key
+It could also decode the encoded files using the key 
+End project
