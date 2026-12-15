@@ -13,14 +13,18 @@ app.get('/api/text', async (req, res) => {
   try {
     const filePath = path.join(__dirname, 'ProjectDesc.txt');
     const content = await fs.readFile(filePath, 'utf-8');
-    
-    res.json({ text: content });
+    const lines = content
+      .split(/\r?\n/)
+      .map((line) => line.trim())
+      .filter((line) => line.length > 0);
+
+    res.json({ lines });
   } catch (error) {
     console.error('Error reading file:', error);
     res.status(500).json({ error: 'Failed to read the text file.' });
   }
 });
 
-app.listen(3001, () => {
-  console.log('Server listening on 3001');
+app.listen(5000, () => {
+  console.log('Server listening on 5000');
 });
