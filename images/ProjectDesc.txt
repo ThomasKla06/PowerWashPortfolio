@@ -1,0 +1,10 @@
+CS 458-002 Software Engineering Practicum
+Modular Storefront
+Tools used: Node.js React.js Express PostgresSQL PGAdmin VSCode Github
+Worked in a group of 4 to develop a web application that allows users to easily create websites using premade code snippets as building blocks
+Site features project creation and saving, secure user accounts, easily navigable UI
+Group members worked together through agile development with daily SCRUM and using Jira for sprint planning and task management
+I worked on the site navigation, user account creation and authorization, overall design and the website creation tools
+The project gave me experience as close to that of working in industry as possible in a class setting with regular sprint reviews and deadlines needing to be met
+End project
+CS 348-002 Software Engineering 
